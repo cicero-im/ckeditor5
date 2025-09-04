@@ -20,14 +20,14 @@
     "@ckeditor/ckeditor5-ui": "44.2.1",
     "@ckeditor/ckeditor5-upload": "44.2.1",
     "@ckeditor/ckeditor5-utils": "44.2.1",
-    "ckeditor5": "44.2.1",
+    "ckeditor5": "45.2.2",
     "blurhash": "2.0.5",
     "lodash-es": "4.17.21"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-autosave": "44.2.1",
     "@ckeditor/ckeditor5-basic-styles": "44.2.1",
-    "@ckeditor/ckeditor5-clipboard": "44.2.1",
+    "@ckeditor/ckeditor5-clipboard": "46.0.3",
     "@ckeditor/ckeditor5-dev-utils": "^46.0.0",
     "@ckeditor/ckeditor5-editor-classic": "44.2.1",
     "@ckeditor/ckeditor5-essentials": "44.2.1",
