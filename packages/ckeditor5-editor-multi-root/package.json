@@ -16,7 +16,7 @@
     "@ckeditor/ckeditor5-engine": "44.2.1",
     "@ckeditor/ckeditor5-ui": "44.2.1",
     "@ckeditor/ckeditor5-utils": "44.2.1",
-    "ckeditor5": "44.2.1",
+    "ckeditor5": "45.2.2",
     "lodash-es": "4.17.21"
   },
   "devDependencies": {
@@ -29,7 +29,7 @@
     "@ckeditor/ckeditor5-table": "44.2.1",
     "@ckeditor/ckeditor5-typing": "44.2.1",
     "@ckeditor/ckeditor5-undo": "44.2.1",
-    "@ckeditor/ckeditor5-clipboard": "44.2.1",
+    "@ckeditor/ckeditor5-clipboard": "46.0.3",
     "@ckeditor/ckeditor5-watchdog": "44.2.1",
     "@ckeditor/ckeditor5-image": "44.2.1",
     "@ckeditor/ckeditor5-link": "44.2.1",
