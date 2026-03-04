@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-basic-styles": "44.2.1",
-    "@ckeditor/ckeditor5-clipboard": "44.2.1",
+    "@ckeditor/ckeditor5-clipboard": "47.6.0",
     "@ckeditor/ckeditor5-editor-classic": "44.2.1",
     "@ckeditor/ckeditor5-enter": "44.2.1",
     "@ckeditor/ckeditor5-heading": "44.2.1",

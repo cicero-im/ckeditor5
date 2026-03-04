@@ -15,11 +15,11 @@
   "dependencies": {
     "@ckeditor/ckeditor5-core": "44.2.1",
     "@ckeditor/ckeditor5-upload": "44.2.1",
-    "ckeditor5": "44.2.1"
+    "ckeditor5": "45.2.2"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-basic-styles": "44.2.1",
-    "@ckeditor/ckeditor5-clipboard": "44.2.1",
+    "@ckeditor/ckeditor5-clipboard": "47.6.0",
     "@ckeditor/ckeditor5-dev-utils": "^46.0.0",
     "@ckeditor/ckeditor5-editor-classic": "44.2.1",
     "@ckeditor/ckeditor5-enter": "44.2.1",

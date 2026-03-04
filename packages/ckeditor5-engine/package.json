@@ -25,12 +25,12 @@
   "main": "src/index.ts",
   "dependencies": {
     "@ckeditor/ckeditor5-utils": "44.2.1",
-    "lodash-es": "4.17.21"
+    "lodash-es": "4.17.23"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-basic-styles": "44.2.1",
     "@ckeditor/ckeditor5-block-quote": "44.2.1",
-    "@ckeditor/ckeditor5-clipboard": "44.2.1",
+    "@ckeditor/ckeditor5-clipboard": "47.6.0",
     "@ckeditor/ckeditor5-cloud-services": "44.2.1",
     "@ckeditor/ckeditor5-core": "44.2.1",
     "@ckeditor/ckeditor5-editor-classic": "44.2.1",
