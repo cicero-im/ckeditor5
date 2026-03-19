@@ -16,8 +16,8 @@
     "@ckeditor/ckeditor5-engine": "44.2.1",
     "@ckeditor/ckeditor5-ui": "44.2.1",
     "@ckeditor/ckeditor5-utils": "44.2.1",
-    "ckeditor5": "44.2.1",
-    "lodash-es": "4.17.21"
+    "ckeditor5": "45.2.2",
+    "lodash-es": "4.17.23"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-basic-styles": "44.2.1",

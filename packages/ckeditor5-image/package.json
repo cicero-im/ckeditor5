@@ -22,8 +22,8 @@
     "@ckeditor/ckeditor5-upload": "44.2.1",
     "@ckeditor/ckeditor5-utils": "44.2.1",
     "@ckeditor/ckeditor5-widget": "44.2.1",
-    "ckeditor5": "44.2.1",
-    "lodash-es": "4.17.21"
+    "ckeditor5": "45.2.2",
+    "lodash-es": "4.17.23"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-adapter-ckfinder": "44.2.1",
@@ -39,7 +39,7 @@
     "@ckeditor/ckeditor5-essentials": "44.2.1",
     "@ckeditor/ckeditor5-heading": "44.2.1",
     "@ckeditor/ckeditor5-html-embed": "44.2.1",
-    "@ckeditor/ckeditor5-html-support": "44.2.1",
+    "@ckeditor/ckeditor5-html-support": "47.6.0",
     "@ckeditor/ckeditor5-indent": "44.2.1",
     "@ckeditor/ckeditor5-link": "44.2.1",
     "@ckeditor/ckeditor5-list": "44.2.1",

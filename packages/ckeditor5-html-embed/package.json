@@ -29,7 +29,7 @@
     "@ckeditor/ckeditor5-paragraph": "44.2.1",
     "@ckeditor/ckeditor5-table": "44.2.1",
     "@ckeditor/ckeditor5-theme-lark": "44.2.1",
-    "lodash-es": "^4.17.15",
+    "lodash-es": "^4.17.23",
     "sanitize-html": "^2.13.0",
     "typescript": "5.0.4",
     "webpack": "^5.94.0",
