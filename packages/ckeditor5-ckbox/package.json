@@ -20,9 +20,9 @@
     "@ckeditor/ckeditor5-ui": "44.2.1",
     "@ckeditor/ckeditor5-upload": "44.2.1",
     "@ckeditor/ckeditor5-utils": "44.2.1",
-    "ckeditor5": "44.2.1",
+    "ckeditor5": "45.2.2",
     "blurhash": "2.0.5",
-    "lodash-es": "4.17.21"
+    "lodash-es": "4.18.1"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-autosave": "44.2.1",
