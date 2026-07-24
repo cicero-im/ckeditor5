@@ -28,7 +28,7 @@
     "@ckeditor/ckeditor5-ui": "44.2.1",
     "@ckeditor/ckeditor5-utils": "44.2.1",
     "@ckeditor/ckeditor5-watchdog": "44.2.1",
-    "lodash-es": "4.17.21"
+    "lodash-es": "4.18.1"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-autoformat": "44.2.1",
