@@ -17,7 +17,7 @@
     "@ckeditor/ckeditor5-core": "44.2.1",
     "@ckeditor/ckeditor5-upload": "44.2.1",
     "@ckeditor/ckeditor5-utils": "44.2.1",
-    "ckeditor5": "44.2.1"
+    "ckeditor5": "45.2.2"
   },
   "devDependencies": {
     "@ckeditor/ckeditor5-clipboard": "44.2.1",
